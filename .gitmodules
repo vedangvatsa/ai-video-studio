@@ -1,0 +1,6 @@
+[submodule "ai-video-captions"]
+	path = ai-video-captions
+	url = https://github.com/nicolaigaina/ai-video-captions.git
+[submodule "whisper-remotion"]
+	path = whisper-remotion
+	url = https://github.com/imtiaj-007/whisper-remotion.git
